@@ -14,14 +14,14 @@ Technical specifications for the Raspberry Pi and Camera Module are shown below.
 * 40pin extended GPIO
 * 4 x USB 2 ports
 * 4 pole Stereo output and Composite video port
-* Full size HDMI
+* Full-size HDMI
 * CSI camera port for connecting the Raspberry Pi camera
 * DSI display port for connecting the Raspberry Pi touch screen display
-* Micro SD port for loading your operating system and storing data
-* Micro USB power source
+* Micro-SD port for loading your operating system and storing data
+* Micro-USB power source
 
 ### Pi Noir Camera
-[Pi Noir](http://www.raspberrypi-spy.co.uk/wp-content/uploads/2013/05/Raspberry-Pi-Camera-Module-Diagram.png)
+![Pi Noir](http://www.raspberrypi-spy.co.uk/wp-content/uploads/2013/05/Raspberry-Pi-Camera-Module-Diagram.png)
 * Omnivision 5647 sensor in a fixed-focus module without IR filter
 * 5 megapixel
 * 2592×1944 stills
