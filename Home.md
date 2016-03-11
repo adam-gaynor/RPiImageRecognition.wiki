@@ -36,6 +36,13 @@ Technical specifications for the Raspberry Pi and Camera Module are shown below.
 * Raspberry Pi Noir Camera board $29.95
 * Total $69.90
 
+## How it All Works
+As can be seen in the code repository, the Camera Module is initialized, the resolution is set as a 640x480 tuple, flipped (since my camera rested upside down), the framerate is set, and a handle is created. The handle (rawCapture) variable is used to pull data directly from the camera stream which is created by using a for loop to continuously capture images at a set frame rate. Each image captured by the camera is then converted into a Numpy array for processing. This image is then resized, converted to grayscale, and blurred for easier processing by the OpenCV library. 
+
+After this, the first frame is saved to create a sort of background that each following frame can be compared to. Any change in the frame will show up as a white blur which can easily be processed by the problematic function findContours() from earlier in this page. A weighted average is taken in order to make movement detection less susceptible to random noise. This further changes the first frame. The difference is then found between the first frame and subsequent frames. A threshold image is then computed by filling holes, resizing, and finally, the contours are computed and stored in the cnts variable.
+
+A bounding box is then made around the contours and text is added to show the presence of movement. The final statements allow the stream to be ended by the user pressing the "q" key on the keyboard.
+
 ## Challenges faced
 Firstly, installing and compiling OpenCv on the Rpi was an overnight 10-12 hour process which was completed with a command line script using Make and apt-get. A virtual environment was then created so as not to cause problems with the system's Python interpreter. OpenCv, imutils, and required libraries were then added to this virtual environment's available packages. Getting the included Python IDE IDLE to then utilize these libraries was a matter of running a Python script to open IDLE under the Virtual environment rather than the system's interpreter using the command line.
 
