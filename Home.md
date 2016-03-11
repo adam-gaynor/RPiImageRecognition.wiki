@@ -8,7 +8,7 @@ Using the Raspberry Pi Noir camera, simple image tracking software was created. 
 Technical specifications for the Raspberry Pi and Camera Module are shown below. All specs were obtained from (1)
 
 ### The Raspberry Pi 2 
-
+![Raspberry Pi 2](https://www.element14.com/community/servlet/JiveServlet/showImage/102-42993-18-67171/RasPI+(2).jpg)
 * Broadcom BCM2836 Arm7 Quad Core Processor powered Single Board Computer running at 900MHz
 * 1GB RAM
 * 40pin extended GPIO
