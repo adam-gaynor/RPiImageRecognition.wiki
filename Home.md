@@ -50,7 +50,7 @@ This line was changed to...
 Although this was a very simple change, it took significant debugging time to find this error in my code. The findContours function is used to find the contours of a white object on a black background. This is a key concept in edge detection, corner detection, obstacle avoidance, and motion detection. 
 
 ## Demonstration Video
-![Demo Video](https://www.youtube.com/watch?v=rhjSLo3PVNw&feature=youtu.be)
+![Demo Video](https://youtu.be/rhjSLo3PVNw)
 
 ## Resources
 [1]A.  Rosebrock, "Accessing the Raspberry Pi Camera with OpenCV and Python - PyImageSearch", PyImageSearch, 2015. [Online]. Available: http://www.pyimagesearch.com/2015/03/30/accessing-the-raspberry-pi-camera-with-opencv-and-python/. [Accessed: 08- Mar- 2016].
